@@ -1,0 +1,12 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "minSupportedVersionCode": 1,
+  "forceUpdate": false,
+  "apkUrl": "https://github.com/escalez/TOP_NET/releases/download/v1.0.0/topnet-v1.0.0.apk",
+  "sizeBytes": 14962602,
+  "sha256": "c2f50d04f303206b8de465fe336bb416556365575259aeae6d56ca51c1eaec20",
+  "changelog": "- الإصدار الأول من تطبيق شبكة توب نت.\n- دعم بوابات المشتركين، نقاط البيع، موزّعي الكروت ونظام المحاسبة.\n- نظام تحديث هوائي جديد عبر المستودع.",
+  "changelogUrl": "https://raw.githubusercontent.com/escalez/TOP_NET/main/ota/changelog/v1.0.0.txt",
+  "updatedAt": "2026-12-19T00:08:00Z"
+}
