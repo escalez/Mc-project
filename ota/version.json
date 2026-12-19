@@ -1,12 +1,12 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
+  "versionCode": 3,
+  "versionName": "1.0.2",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
-  "apkUrl": "https://github.com/escalez/TOP_NET/releases/download/v1.0.1/topnet-v1.0.1.apk",
+  "apkUrl": "https://github.com/escalez/TOP_NET/releases/download/v1.0.2/topnet-v1.0.2.apk",
   "sizeBytes": 3375806,
-  "sha256": "f968b8d8ff2c5b3009693dc146645b1948aad810dad572b7535852c82f85a5a6",
-  "changelog": "- تقليل حجم التطبيق بنسبة 77.5% (من 14.3 MB إلى 3.22 MB) دون التأثير على أي ميزة.\n- تحسينات في استقرار نسخة الإطلاق وأداء التحديث الهوائي.\n- رفع رقم الإصدار تلقائياً عند بناء نسخ Release.",
-  "changelogUrl": "https://raw.githubusercontent.com/escalez/TOP_NET/main/ota/changelog/v1.0.1.txt",
-  "updatedAt": "2026-12-19T00:35:15.890537300Z"
+  "sha256": "5fdae568ca741c969727e343229ffd55c57ba2f81924bca4c3a8e99dbd1e5c11",
+  "changelog": "- تحديث إعدادات الاتصال بالخادم الرئيسي لتحسين سرعة واستقرار الخدمة.\n- تحسينات عامة في الأداء والاستقرار.",
+  "changelogUrl": "https://raw.githubusercontent.com/escalez/TOP_NET/main/ota/changelog/v1.0.2.txt",
+  "updatedAt": "2026-12-19T00:47:19.060274600Z"
 }
